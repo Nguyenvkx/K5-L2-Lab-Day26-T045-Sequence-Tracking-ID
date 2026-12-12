@@ -29,11 +29,11 @@ Mỗi thành viên đồng thời tạo một báo cáo riêng trong `report/tea
 - **Vai trò & phần việc cụ thể:** Trưởng nhóm; ghép Phase 1 và Phase 2 bằng `tools/ghep.py`; gán cuboid và Track frame 0–3; cấp `gid` 1–14 cho khúc đầu.
 - **Bằng chứng:** `nop_bai/p1/goc/1.json`, `nop_bai/p2/goc/1.json`, `SO_ID.csv` (dòng `gid` 1–14).
 
-### Thành viên 2 — ... (MSSV: ...)
+### Thành viên 2 — Nguyễn Xuân Khánh (MSSV: 2A202603075)
 
 - **STT & khúc phụ trách:** 2, frame 3–7
-- **Vai trò & phần việc cụ thể:** Giữ guideline; ...
-- **Bằng chứng:** `nop_bai/p1/goc/2.json`, `nop_bai/p2/goc/2.json`, `QUYET_DINH.md`.
+- **Vai trò & phần việc cụ thể:** Giữ guideline (`QUYET_DINH.md`); gán 72 cuboid (Phase 1) cho khúc frame 3–7 và gộp 15 Track (Phase 2); nối `gid` 1–14 của Thành viên 1 từ frame gối `3`, cấp `gid` 15 cho xe ô tô ngược chiều xuất hiện từ frame 5; bật `Occluded` cho `gid` 9 ở frame 4 sau kiểm chéo; kiểm chéo khúc của Thành viên 3 ở frame gối `7`; ghi kết quả hiệu chỉnh frame 0, 12 và các quyết định chung vào `QUYET_DINH.md`.
+- **Bằng chứng:** `nop_bai/p1/goc/2.json`, `nop_bai/p2/goc/2.json`, `nop_bai/p1/2.json`, `nop_bai/p2/2.json`, `SO_ID.csv` (dòng `gid` 15), `QUYET_DINH.md`, `KIEM_CHEO.md`, `report/team/2A202603075_NguyenXuanKhanh.md`.
 
 ### Thành viên 3 — Huỳnh Nhật Quang (MSSV: 2A202603113)
 
