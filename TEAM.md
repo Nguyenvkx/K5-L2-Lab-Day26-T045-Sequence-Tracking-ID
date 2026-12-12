@@ -14,7 +14,7 @@ Số thứ tự (`STT`) trong bảng này phải khớp với tên tệp cá nh�
 | STT | Họ tên | MSSV | Email | Khúc (frame) | Vai trò |
 | --: | ------ | ---- | ----- | ------------ | ------- |
 |   1 | Võ Khắc Xuân Nguyên    | 2A202603122  | nguyenvkx@gmail.com   | 0–3          | Trưởng nhóm (ghép tệp, quản lý repo, cấp `gid` đầu tiên) |
-|   2 | ...    | ...  | ...   | 3–7          | Giữ guideline (`QUYET_DINH.md`) |
+|   2 | Nguyễn Xuân Khánh   | 2A202603075| khanhblackjaky@gmail.com  | 3–7          | Giữ guideline (`QUYET_DINH.md`) |
 |   3 | Huỳnh Nhật Quang       | 2A202603113  | nhatquangh72@gmail.com | 7–11 | Giữ sổ ID (`SO_ID.csv`) |
 |   4 | Vũ Việt Anh            | 2A202603214  | vanhvuuu2006@gmail.com | 11–16 | QC (`KIEM_CHEO.md`) |
 |   5 | Nguyễn Viết Minh Hoàng | 2A202603281 | dkfbrip@gmail.com | 16–24 | Kiểm hướng & kích thước, viết báo cáo nhóm (`report/team/group_report.md`) |
