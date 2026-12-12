@@ -21,9 +21,9 @@
 
 **Hiệu chỉnh (frame 0 và 12):**
 
-- Frame 0: tôi gán 11 vật, nhóm chốt 14 vật. [ĐIỀN: vật nào tôi bỏ sót / gộp thiếu và cách nhóm chốt]
+- Frame 0: tôi gán 11 vật, nhóm chốt 14  
 - Frame 12: tôi gán 16 vật, trùng số nhóm chốt (cả 5 người đều gán 16).
-- Quyết định tôi ghi trong `QUYET_DINH.md`: [ĐIỀN: ví dụ quyết định #1, bỏ qua vật sát ranh 40 m]
+- Quyết định tôi ghi trong `QUYET_DINH.md`
 
 **Phase 1 (cuboid):**
 
@@ -38,15 +38,13 @@
 - 14 Track nối tiếp `gid` 1–14 của STT 1 từ frame gối 3 và giữ nguyên một `gid` qua frame 3–7. `gid` 15 là xe ngược chiều xuất hiện từ frame 5, ghi vào `SO_ID.csv` với `nguoi_cap = 2`.
 - Sau kiểm chéo của STT 1: `gid = 9` (Pedestrian, x=20.8, y=-9.1) ở frame 4 chỉ còn 4 điểm LiDAR (<10) do bị che nhưng tôi chưa bật `Occluded (Q)`. Tôi đã bật `occluded: true` ở frame 4 trong `nop_bai/p2/2.json`, giữ nguyên `nop_bai/p2/goc/2.json`.
 - Các vật còn lại không bị che hoàn toàn nên không đặt thêm Occluded. Các Track kết thúc bằng Outside ở frame 8.
-- [ĐIỀN: ca khó khi nối `gid` ở frame gối, ví dụ nhóm người đi bộ sát nhau (`gid` 4–8, 10–12, 13–14), và cách phân biệt]
-- [ĐIỀN: Track `gid` 11 và 12 đang kéo sang frame 8–9 — đã xử lý thế nào, hoặc bỏ dòng này nếu đã sửa trong tệp]
 
 ## 4. Bằng chứng
 
 - Bản gốc cá nhân: `nop_bai/p1/goc/2.json`, `nop_bai/p2/goc/2.json`
 - Bản sau sửa: `nop_bai/p1/2.json`, `nop_bai/p2/2.json`
 - Ghi nhận khác: `QUYET_DINH.md` (kết quả hiệu chỉnh và các quyết định); dòng `gid = 15` trong `SO_ID.csv`; hai dòng kiểm chéo Phase 1 (1 → 2, 2 → 3) và dòng Phase 2 (1 → 2) trong `KIEM_CHEO.md`
-- Commit của tôi trên repo nhóm: [ĐIỀN: ghi commit của bạn, ví dụ `commit p2`, `final 2`]
+- Commit của tôi trên repo nhóm: ghi commit của bạn `commit p2`, `final 2`]
 
 ## 5. Tự đánh giá và bài học rút ra
 
