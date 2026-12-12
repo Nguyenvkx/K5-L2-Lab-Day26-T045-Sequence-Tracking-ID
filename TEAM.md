@@ -16,7 +16,7 @@ Số thứ tự (`STT`) trong bảng này phải khớp với tên tệp cá nh�
 |   1 | Võ Khắc Xuân Nguyên    | 2A202603122  | ...   | 0–3          | Trưởng nhóm (ghép tệp, quản lý repo, cấp `gid` đầu tiên) |
 |   2 | ...    | ...  | ...   | 3–7          | Giữ guideline (`QUYET_DINH.md`) |
 |   3 | ...    | ...  | ...   | 7–11         | Giữ sổ ID (`SO_ID.csv`) |
-|   4 | ...    | ...  | ...   | 11–16        | QC (`KIEM_CHEO.md`) |
+|   4 | Vũ Việt Anh            | 2A202603214  | <email-cua-ban> | 11–16 | QC (`KIEM_CHEO.md`) |
 |   5 | Nguyễn Viết Minh Hoàng | 2A202603281 | dkfbrip@gmail.com | 16–24 | Kiểm hướng & kích thước, viết báo cáo nhóm (`report/team/group_report.md`) |
 
 ## Cá nhân
@@ -41,11 +41,11 @@ Mỗi thành viên đồng thời tạo một báo cáo riêng trong `report/tea
 - **Vai trò & phần việc cụ thể:** Giữ sổ ID; ...
 - **Bằng chứng:** `nop_bai/p1/goc/3.json`, `nop_bai/p2/goc/3.json`, `SO_ID.csv`.
 
-### Thành viên 4 — ... (MSSV: ...)
+### Thành viên 4 — Vũ Việt Anh (MSSV: 2A202603214)
 
 - **STT & khúc phụ trách:** 4, frame 11–16
-- **Vai trò & phần việc cụ thể:** QC; ...
-- **Bằng chứng:** `nop_bai/p1/goc/4.json`, `nop_bai/p2/goc/4.json`, `KIEM_CHEO.md`.
+- **Vai trò & phần việc cụ thể:** QC (`KIEM_CHEO.md`); gán 109 cuboid (Phase 1) và gộp 16 chuỗi Track ID (Phase 2) cho khúc frame 11–16; kiểm chéo vòng tròn cho Thành viên 5; phối hợp xử lý bất đồng tại hai frame gối `11` (với Thành viên 3) và `16` (với Thành viên 5) trong `khac_biet*.csv` và đồng bộ `gid` khớp `SO_ID.csv`.
+- **Bằng chứng:** `nop_bai/p1/goc/4.json`, `nop_bai/p2/goc/4.json`, `nop_bai/p1/4.json`, `nop_bai/p2/4.json`, `KIEM_CHEO.md`, `report/team/2A202603214_VuVietAnh.md`.
 
 ### Thành viên 5 — Nguyễn Viết Minh Hoàng (MSSV: 2A202603281)
 
