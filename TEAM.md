@@ -15,7 +15,7 @@ Số thứ tự (`STT`) trong bảng này phải khớp với tên tệp cá nh�
 | --: | ------ | ---- | ----- | ------------ | ------- |
 |   1 | Võ Khắc Xuân Nguyên    | 2A202603122  | nguyenvkx@gmail.com   | 0–3          | Trưởng nhóm (ghép tệp, quản lý repo, cấp `gid` đầu tiên) |
 |   2 | ...    | ...  | ...   | 3–7          | Giữ guideline (`QUYET_DINH.md`) |
-|   3 | ...    | ...  | ...   | 7–11         | Giữ sổ ID (`SO_ID.csv`) |
+|   3 | Huỳnh Nhật Quang       | 2A202603113  | nhatquangh72@gmail.com | 7–11 | Giữ sổ ID (`SO_ID.csv`) |
 |   4 | Vũ Việt Anh            | 2A202603214  | vanhvuuu2006@gmail.com | 11–16 | QC (`KIEM_CHEO.md`) |
 |   5 | Nguyễn Viết Minh Hoàng | 2A202603281 | dkfbrip@gmail.com | 16–24 | Kiểm hướng & kích thước, viết báo cáo nhóm (`report/team/group_report.md`) |
 
@@ -35,11 +35,11 @@ Mỗi thành viên đồng thời tạo một báo cáo riêng trong `report/tea
 - **Vai trò & phần việc cụ thể:** Giữ guideline; ...
 - **Bằng chứng:** `nop_bai/p1/goc/2.json`, `nop_bai/p2/goc/2.json`, `QUYET_DINH.md`.
 
-### Thành viên 3 — ... (MSSV: ...)
+### Thành viên 3 — Huỳnh Nhật Quang (MSSV: 2A202603113)
 
-- **STT & khúc phụ trách:** 3, frame 7–11
-- **Vai trò & phần việc cụ thể:** Giữ sổ ID; ...
-- **Bằng chứng:** `nop_bai/p1/goc/3.json`, `nop_bai/p2/goc/3.json`, `SO_ID.csv`.
+- **STT & khúc phụ trách:** 3, frame 7–11 (frame 7 gối với Thành viên 2, frame 11 gối với Thành viên 4)
+- **Vai trò & phần việc cụ thể:** Giữ sổ ID (`SO_ID.csv`); gán 79 cuboid (Phase 1) cho khúc frame 7–11 (19 `Car`, 55 `Pedestrian`, 5 `Cyclist`); sửa theo kiểm chéo của Thành viên 2 ở frame gối 7 (bỏ 1 `Car` thừa < 10 điểm, chỉnh hướng `Car` (34.8, 3.6), chỉnh lại kích thước nhóm `Pedestrian`); gộp 16 Track (Phase 2) cho khúc 7–11, nhận `gid` 1–15 từ Thành viên 2 tại frame 7 và cấp `gid=16` cho `Car` đỗ xa bên trái xuất hiện từ frame 8; đặt `Outside` tại frame 12; đề xuất quyết định #3 trong `QUYET_DINH.md` (không gán bus).
+- **Bằng chứng:** `nop_bai/p1/goc/3.json`, `nop_bai/p1/3.json`, `nop_bai/p2/goc/3.json`, `nop_bai/p2/3.json`, `SO_ID.csv` (`gid=16`), `QUYET_DINH.md` (quyết định #3), `KIEM_CHEO.md` (dòng Phase 1 `2 → 3`), `report/team/2A202603113_HuynhNhatQuang.md`.
 
 ### Thành viên 4 — Vũ Việt Anh (MSSV: 2A202603214)
 
