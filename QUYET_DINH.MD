@@ -8,7 +8,7 @@ Ca guideline đã nói rõ thì không cần ghi lại; chỉ ghi khi guideline 
 
 - Số vật mỗi người gán ở frame 0: STT1 = 12 · STT2 = 11 · STT3 = 13 · STT4 = 14 · STT5 = 13 → chốt: 14
 - Số vật mỗi người gán ở frame 12: STT1 = 16 · STT2 = 16 · STT3 = 16 · STT4 = 16 · STT5 = 16 → chốt: 16
-- Số điểm bất đồng ban đầu (lớp / hướng / kích thước / có-không): ... (dùng cho mục 2 của `group_report.md`)
+- Số điểm bất đồng ban đầu (lớp / hướng / kích thước / có-không): Lớp: 2 ca (Car/Van ở xe ngược chiều, Truck/không gán bus) · Hướng (>15°): 3 ca · Kích thước (>15%): 10–12 vật ở frame 0 & 12 (39 lỗi tại frame gối trước kiểm chéo) · Có-không: 11–14 vật ở frame 0, 16–20 vật ở frame 12 (12 lỗi tại frame gối trước kiểm chéo) (dùng cho mục 2 của `group_report.md`)
 
 ## Các quyết định
 
