@@ -1,0 +1,15 @@
+gid,lop,mo_ta,frame_dau,frame_cuoi,nguoi_cap
+1,Car,xe dau gan ben trai dung yen (x=15.7 y=6.1),0,3,1
+2,Car,xe xa ben trai (x=24.0 y=6.2),0,3,1
+3,Cyclist,xe dap ben trai di ve phia xe ghi hinh (x=29.5 y=4.2),0,3,1
+4,Pedestrian,nhom 5 nguoi gan ben phai - sat duong nhat (x=11.8 y=-5.0),0,3,1
+5,Pedestrian,nhom 5 nguoi gan ben phai - nguoi thu 2 (x=11.7 y=-6.0),0,3,1
+6,Pedestrian,nhom 5 nguoi gan ben phai - nguoi thu 3 (x=11.8 y=-6.9),0,3,1
+7,Pedestrian,nhom 5 nguoi gan ben phai - nguoi thu 4 (x=11.9 y=-7.5),0,3,1
+8,Pedestrian,nhom 5 nguoi gan ben phai - ngoai cung (x=11.3 y=-8.2),0,3,1
+9,Pedestrian,nguoi di mot minh xa ben phai (x=19.7 y=-9.2),0,3,1
+10,Pedestrian,nhom 3 nguoi xa ben phai - sat duong (x=35.9 y=-3.8),0,3,1
+11,Pedestrian,nhom 3 nguoi xa ben phai - giua (x=36.0 y=-4.6),0,3,1
+12,Pedestrian,nhom 3 nguoi xa ben phai - ngoai (x=36.0 y=-5.4),0,3,1
+13,Pedestrian,cap 2 nguoi ben trai - gan duong (x=20.8 y=8.0),0,3,1
+14,Pedestrian,cap 2 nguoi ben trai - ngoai (x=20.8 y=8.7),0,3,1
