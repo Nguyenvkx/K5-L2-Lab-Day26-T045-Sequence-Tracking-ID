@@ -17,7 +17,7 @@ Số thứ tự (`STT`) trong bảng này phải khớp với tên tệp cá nh�
 |   2 | ...    | ...  | ...   | 3–7          | Giữ guideline (`QUYET_DINH.md`) |
 |   3 | ...    | ...  | ...   | 7–11         | Giữ sổ ID (`SO_ID.csv`) |
 |   4 | ...    | ...  | ...   | 11–16        | QC (`KIEM_CHEO.md`) |
-|   5 | ...    | ...  | ...   | 16–24        | Kiểm hướng & kích thước, viết báo cáo nhóm (`report/team/group_report.md`) |
+|   5 | Nguyễn Viết Minh Hoàng | 2A202603281 | dkfbrip@gmail.com | 16–24 | Kiểm hướng & kích thước, viết báo cáo nhóm (`report/team/group_report.md`) |
 
 ## Cá nhân
 
@@ -47,8 +47,8 @@ Mỗi thành viên đồng thời tạo một báo cáo riêng trong `report/tea
 - **Vai trò & phần việc cụ thể:** QC; ...
 - **Bằng chứng:** `nop_bai/p1/goc/4.json`, `nop_bai/p2/goc/4.json`, `KIEM_CHEO.md`.
 
-### Thành viên 5 — ... (MSSV: ...)
+### Thành viên 5 — Nguyễn Viết Minh Hoàng (MSSV: 2A202603281)
 
 - **STT & khúc phụ trách:** 5, frame 16–24
-- **Vai trò & phần việc cụ thể:** Kiểm hướng & kích thước ở frame gối và trong `khac_biet*.csv`; viết báo cáo nhóm; ...
-- **Bằng chứng:** `nop_bai/p1/goc/5.json`, `nop_bai/p2/goc/5.json`, `report/team/group_report.md`.
+- **Vai trò & phần việc cụ thể:** Kiểm hướng & kích thước ở frame gối và trong `khac_biet*.csv`; gán cuboid (Phase 1) và gộp 11 Track + 8 shape 1-frame (Phase 2) cho khúc frame 16–24; cấp `gid` 17–19; nối lại Track `Car` `gid=16` khi tái xuất ở frame 21–24 và đồng bộ `gid` khúc 16–24 khớp `SO_ID.csv`; tổng hợp và viết báo cáo nhóm `report/team/group_report.md`.
+- **Bằng chứng:** `nop_bai/p1/goc/5.json`, `nop_bai/p2/goc/5.json`, `nop_bai/p1/5.json`, `nop_bai/p2/5.json`, `SO_ID.csv` (`gid` 17–19), `QUYET_DINH.md` (quyết định #5), `report/team/group_report.md`, `report/team/2A202603281_NguyenVietMinhHoang.md`.
