@@ -1,8 +1,21 @@
-| Ca khó | Frame ví dụ | Cách xử lý đề xuất | Lý do / Ghi chú |
-| --- | --- | --- | --- |
-| Xe buýt trắng giữa đường (không có lớp `Bus` trong 5 lớp) | 0, 12, 17–24 | Gán lớp `Truck`, bật `uncertain = có`; chỉ thấy đuôi xe nên vẽ theo kích thước thật (~10,5 × 2,5 × 2,9 m) kéo về phía trước (`+X`) | Theo `GUIDELINE.md`, `Van` chỉ gồm minibus cỡ nhỏ, xe buýt cỡ lớn gần với `Truck` (≥ 6 × 2,3 × 2,8 m) và không co hộp theo mặt đuôi. |
-| Xe VW xanh dương (`Van`) bị cắt mép trái ảnh ở cuối đoạn | 20–22 | Giữ nguyên kích thước thật (4,75 × 1,88 × 1,96 m), đặt `truncated = có` từ frame 20 đến 22; sang frame 23 không còn trong ảnh camera nên ngừng gán | Đảm bảo không co hộp khi vật cắt mép ảnh và tuân thủ điều kiện "nhìn thấy trong ảnh camera". |
-| Xe đen Mercedes SLK (`Car`) bị xe `Van` che khuất | 17–21 | Không gán ở frame 17–20 (bị che khuất hoàn toàn / dưới 10 điểm LiDAR trên thân xe); bắt đầu gán lại từ frame 21 (`occlusion = 1`) với kích thước thật ước lượng từ frame 22–24 | Tránh gán nhầm điểm tán cây phía trên xe ở frame 17–20. |
-| Người đi bộ phía xa bị cột biển `[H]` hoặc xe che ở một số frame | 19, 22, 24 | Chỉ gán ở các frame có đủ ≥ 10 điểm LiDAR và thấy trong ảnh (`occlusion = 1` hoặc `2`); bỏ qua ở frame bị cột biển `[H]` che làm tụt xuống dưới 10 điểm | Sang Phase 2 sẽ gộp thành 1 Track xuyên suốt và bật cờ `Occluded (Q)` tại frame bị che hẳn. |
-| Vật ở ranh giới ~40 m (xe `Van` ở frame 0, xe bạc ở frame 12) | 0, 12 | Thống nhất cách đo 40 m (theo tâm khối hay mặt gần nhất) để tránh lệch số lượng vật ở biên 40 m | Ở frame 0, đầu xe `Van` ở ~38,8 m nhưng tâm ở ~40,9 m nên tạm không tính vào 13 vật của frame 0. |
-| Xe đạp dựng không người ở bãi xe vỉa hè phải | 0, 12, 17–24 | Không gán | Đúng theo `GUIDELINE.md` ("xe đạp dựng không người" không thuộc `Cyclist`). |
+# Sổ quyết định
+
+Người giữ sổ: STT 2 (Giữ guideline). Mỗi chỗ khác nhau khi hiệu chỉnh frame 0 và frame 12, và mỗi ca khó gặp khi gán, ghi **một dòng**.
+Dòng nào còn `...` ở cột "Đã chốt" là câu hỏi nhóm **chưa chốt**: chốt xong thì thay `...` bằng cách làm cụ thể và ghi người ghi (STT).
+Ca guideline đã nói rõ thì không cần ghi lại; chỉ ghi khi guideline chưa nói hoặc khi nhóm hiểu khác nhau.
+
+## Kết quả hiệu chỉnh frame 0 và frame 12
+
+- Số vật mỗi người gán ở frame 0: STT1 = 12 · STT2 = 11 · STT3 = 13 · STT4 = 14 · STT5 = 13 → chốt: 14
+- Số vật mỗi người gán ở frame 12: STT1 = 16 · STT2 = 16 · STT3 = 16 · STT4 = 16 · STT5 = 16 → chốt: 16
+- Số điểm bất đồng ban đầu (lớp / hướng / kích thước / có-không): ... (dùng cho mục 2 của `group_report.md`)
+
+## Các quyết định
+
+| # | Frame, vật | Câu hỏi | Đã chốt | Người ghi |
+|---|---|---|---|---|
+| 1 | Chung | Vật nằm sát ranh 40 m: tính khoảng cách theo tâm khối hay theo phần thân gần LiDAR nhất? | Bỏ qua vật nằm sát ranh 40m | Khánh |
+| 2 | Chung | Vật thấy trong LiDAR nhưng nằm ngoài khung ảnh camera, hoặc chỉ ló một phần ở mép ảnh: gán hay bỏ, `truncated` đặt thế nào? | Gán và đánh truncated= có | Việt Anh  |
+| 3 | Chung | MPV / minibus / xe thùng nhỏ: ranh giới giữa `Car` và `Van`? | Không gán bus | Quang |
+| 4 | Chung | Nhóm người đi sát nhau, điểm dính liền: tách từng người hay gán chung? | Tách riêng từng người  | Nguyên |
+| 5 | Chung | Ngưỡng `occlusion` 0/1/2: ước lượng "che dưới / quá nửa" theo ảnh camera hay theo point cloud? | Đánh occlusion theo camera | Hoàng |
